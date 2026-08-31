@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme -->
+    <style
+        name="Base.Theme.Infinity_Quiz_App"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Main app colors -->
+        <item name="colorPrimary">@color/purple</item>
+        <item name="colorPrimaryVariant">@color/purple</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Remove default pink Material button colors -->
+        <item name="colorSecondary">@color/white</item>
+        <item name="colorSecondaryVariant">@color/white</item>
+        <item name="colorOnSecondary">@color/optionText</item>
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@color/purple</item>
+        <item name="android:navigationBarColor">@color/purple</item>
+
+        <!-- Window -->
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+
+    </style>
+
+    <style
+        name="Theme.Infinity_Quiz_App"
+        parent="Base.Theme.Infinity_Quiz_App" />
+
+</resources>
